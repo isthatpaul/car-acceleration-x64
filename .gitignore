@@ -8,3 +8,5 @@ x64/
 *.ilk
 *.tlog/
 *.vcxproj.user
+build/
+.tools/
