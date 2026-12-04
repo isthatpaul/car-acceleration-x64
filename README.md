@@ -1,5 +1,7 @@
 ## LBYARCH MCO 2
 
+**Authors:** Paul Martin Ryan Crisologo, Jericho Ocampo
+
 1. Go to dir where build.bat is
 
 2. Run: `.\build.bat`
